@@ -1,0 +1,31 @@
+BTG — BOYI TOLI GUMITTE | TUCCI CYBER NETWORK
+Third-party asset credits and runtime use
+
+BTG brand artwork
+Wide and square BTG logo images were supplied by the project owner for this game identity and launcher icon.
+
+NPC by Dr Nor Hafizah Adnan
+Source: https://sketchfab.com/3d-models/npc-d2ebd003e49e4e7ba5a381ee2c63df3c
+License: CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/
+Runtime changes: converted the source material to core metallic/roughness PBR, normalized the character to 1.72 m, and capped oversized textures at 1024 px per side. The model remains the player character and ambient resident model. The original gesture clip is not selected for the current state machine; idle, talk, and locomotion use retargeted KinemIQ clips.
+
+Low Poly Night City Building Skyline by 99.Miles
+Source: https://sketchfab.com/3d-models/low-poly-night-city-building-skyline-b0035b8713b048bb8ddf311ee67c28c8
+License: CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/
+Runtime changes: used as non-colliding distant skyline scenery; oversized textures are capped at 1024 px per side.
+
+City by golukumar
+Source: https://sketchfab.com/3d-models/city-2e358ed084524a8f963c146a19637815
+License: CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/
+Runtime changes: 2,780 static meshes are merged into material/attribute batches and secondary unused UV sets are discarded. The model remains a streamed district set piece beside Evening Lake. Its source package has no compatible road graph or collision data, so it is not a drivable city map.
+
+KinemIQ Free Animation Pack — Quaternius Universal Animation Library, retargeted/exported by KinemIQ
+Source: supplied KinemIQ Free Animations CC0 GLB pack; https://kinemiq.app/free-game-animations/
+License: CC0 1.0 — https://creativecommons.org/publicdomain/zero/1.0/
+Runtime use: 66-bone Quaternius clips are retargeted to the supplied 66-bone Mixamo NPC rig through Three.js SkeletonUtils. Player states currently use Idle_relaxed, Idle_talking, Walk_forwards, and Run_jog_forwards; ambient residents use real idle and sidewalk walk clips. The animation-only clips retain no root translation on the retargeted character so code-driven travel does not double-translate the rig. Locomotion action speed is scaled from each source clip's root travel. Other supplied actions are included for future state wiring; they are not all currently playable.
+
+Gaming - Gaming Music by vaitsez
+Track ID: 607226. The supplied Pixabay license certificate is preserved at licenses/pixabay-gaming-music-607226-license.txt.
+Runtime use: one non-looping loading-screen track; it follows the saved music volume/mute settings and fades when loading finishes. The MP3 is included only as part of the game build and is not offered as a standalone asset.
+
+The legacy Evening Lake racing and driving world remains preserved. The supplied city model is not advertised as a separate connected city road network.
